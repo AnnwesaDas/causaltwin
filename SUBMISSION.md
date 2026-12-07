@@ -162,13 +162,13 @@ that needs your voice and can't be rushed at the end.**
 ## 3. Checklist before you hit Submit
 
 - [ ] Registration ID — `SNH-7K2MQ`
-- [ ] Project ID — *find this in your registration email*
+- [ ] Project ID — `SNH-FX8HHETS`
 - [ ] Full name, email, mobile
 - [ ] Problem Statement — paste from §1
 - [ ] Proposed Solution — paste from §1
 - [ ] Technologies Used — paste from §1
 - [ ] PPT Drive link — upload the PDF, set sharing to **Anyone with the link →
       Viewer**, then open the link in a private window to confirm it opens
-- [ ] GitHub link — repo must be **Public**; open it logged out to confirm
+- [ ] GitHub link — `https://github.com/AnnwesaDas/causaltwin` — must be **Public**; open it logged out to confirm
 - [ ] Demo video — YouTube **Unlisted**, under 5:00; open it logged out to confirm
 - [ ] Submit with hours to spare, not minutes
