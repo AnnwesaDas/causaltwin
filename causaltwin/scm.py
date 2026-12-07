@@ -305,7 +305,7 @@ if __name__ == "__main__":
             terms = "  ".join(f"{w:+.4f}*{p}" for p, w in eq.coef.items())
             print(f"  {node:16s} = {eq.intercept:+8.3f}  {terms}   (R2={eq.r2:.3f})")
 
-    baseline = worst_window(merged)
+    baseline = worst_window(merged, fitted)
     print(f"\n=== baseline: a high-risk window ===")
     print(f"  failure_risk {baseline['failure_risk']:+.2f}  ->  "
           f"failure probability {failure_probability(baseline['failure_risk']):.1%}")
