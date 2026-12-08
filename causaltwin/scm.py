@@ -307,8 +307,12 @@ if __name__ == "__main__":
 
     baseline = worst_window(merged, fitted)
     print(f"\n=== baseline: a high-risk window ===")
-    print(f"  failure_risk {baseline['failure_risk']:+.2f}  ->  "
-          f"failure probability {failure_probability(baseline['failure_risk']):.1%}")
+    # Report the model's predicted risk, not the window's observed value. The
+    # observed one carries that window's noise, so it disagrees with every
+    # other entry point -- which reads as a bug when the outputs sit together.
+    predicted_risk = fitted.propagate(baseline)[fitted.outcome]
+    print(f"  predicted failure_risk {predicted_risk:+.2f}  ->  "
+          f"failure probability {failure_probability(predicted_risk):.1%}")
     for lever in CONTROLLABLE:
         print(f"  {lever:14s} {baseline[lever]:8.1f}")
 
